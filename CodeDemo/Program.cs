@@ -2,12 +2,8 @@ using System;
 using System.IO.Pipes;
 using System.Runtime.InteropServices;
 
-
-
-
 Manager manager = new Manager();
-string menu = "1. Add Triangle\n2. Add Rectangle\n3. Show Total Area\n4. Show Total Perimeter\n5. Exit\n>";
-
+string menu = "1. Add Triangle\n2. Add Rectangle\n3. Show Total Area\n4. Show Total Perimeter\n5. List Shapes\n6. Exit\n>";
 
 while (true)
 {
@@ -51,6 +47,14 @@ while (true)
             Console.ReadLine();
             break;
         case 5:
+            Console.Clear();
+            Console.WriteLine(manager.ListShapes());
+            Console.Write("Press enter to return to menu.\n>");
+            Console.ReadLine();
+            break;
+        case 6:
+            Console.Clear();
+            Console.Write("Exiting program...\n");
             return 0;
         default:
             Console.Clear();

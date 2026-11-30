@@ -33,5 +33,19 @@ public class Manager
         return totalPerimeter;
     }
 
-        
+    public string ListShapes()
+    {
+        if(shapes.Count <= 0) return "No shapes created.";
+
+        string output = "";
+        output += shapes[0].GetDescription();
+
+        for(int i = 1; i < shapes.Count; i++)
+        {
+            output += ", ";
+            output += shapes[i].GetDescription();
+        }
+
+        return output;
+    }
 }

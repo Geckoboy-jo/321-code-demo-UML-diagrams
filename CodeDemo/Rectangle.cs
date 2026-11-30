@@ -12,4 +12,6 @@ public class Rectangle : Shape
     public override double GetArea(){return Width * Height;}
 
     public override double GetPerimeter(){return 2 * (Width + Height);}
+
+    public override string GetDescription() {return "Rectangle:(w:" + Width + ", h:" + Height + ")";}
 }
