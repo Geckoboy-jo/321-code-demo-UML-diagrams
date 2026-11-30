@@ -1,0 +1,17 @@
+/Users/evanyang/Documents/GitHub/321-code-demo-UML-diagrams/CodeDemo/bin/Debug/net11.0/CodeDemo
+/Users/evanyang/Documents/GitHub/321-code-demo-UML-diagrams/CodeDemo/bin/Debug/net11.0/CodeDemo.deps.json
+/Users/evanyang/Documents/GitHub/321-code-demo-UML-diagrams/CodeDemo/bin/Debug/net11.0/CodeDemo.runtimeconfig.json
+/Users/evanyang/Documents/GitHub/321-code-demo-UML-diagrams/CodeDemo/bin/Debug/net11.0/CodeDemo.runtimeconfig.dev.json
+/Users/evanyang/Documents/GitHub/321-code-demo-UML-diagrams/CodeDemo/bin/Debug/net11.0/CodeDemo.dll
+/Users/evanyang/Documents/GitHub/321-code-demo-UML-diagrams/CodeDemo/bin/Debug/net11.0/CodeDemo.pdb
+/Users/evanyang/Documents/GitHub/321-code-demo-UML-diagrams/CodeDemo/obj/Debug/net11.0/CodeDemo.GeneratedMSBuildEditorConfig.editorconfig
+/Users/evanyang/Documents/GitHub/321-code-demo-UML-diagrams/CodeDemo/obj/Debug/net11.0/CodeDemo.AssemblyInfoInputs.cache
+/Users/evanyang/Documents/GitHub/321-code-demo-UML-diagrams/CodeDemo/obj/Debug/net11.0/CodeDemo.AssemblyInfo.cs
+/Users/evanyang/Documents/GitHub/321-code-demo-UML-diagrams/CodeDemo/obj/Debug/net11.0/CodeDemo.csproj.CoreCompileInputs.cache
+/Users/evanyang/Documents/GitHub/321-code-demo-UML-diagrams/CodeDemo/obj/Debug/net11.0/CodeDemo.sourcelink.json
+/Users/evanyang/Documents/GitHub/321-code-demo-UML-diagrams/CodeDemo/obj/Debug/net11.0/CodeDemo.dll
+/Users/evanyang/Documents/GitHub/321-code-demo-UML-diagrams/CodeDemo/obj/Debug/net11.0/refint/CodeDemo.dll
+/Users/evanyang/Documents/GitHub/321-code-demo-UML-diagrams/CodeDemo/obj/Debug/net11.0/CodeDemo.pdb
+/Users/evanyang/Documents/GitHub/321-code-demo-UML-diagrams/CodeDemo/obj/Debug/net11.0/CodeDemo.genruntimeconfig.cache
+/Users/evanyang/Documents/GitHub/321-code-demo-UML-diagrams/CodeDemo/obj/Debug/net11.0/ref/CodeDemo.dll
+/Users/evanyang/Documents/GitHub/321-code-demo-UML-diagrams/CodeDemo/obj/Debug/net11.0/CodeDemo.csproj.Up2Date
